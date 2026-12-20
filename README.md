@@ -5,8 +5,8 @@
 ---
 
 ## Team Members & Student IDs
-| Name | Student ID | University Email |
-| :--- | :---: | :--- |
+| Name | Student ID 
+| :--- | :---: 
 | **Ahd Osama** | `2305296` 
 | **Amaal Hussein** | `2305280` 
 | **Rana Waleed** | `2305288` 
